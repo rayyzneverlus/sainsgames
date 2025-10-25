@@ -1,0 +1,43 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f8f9fa;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+h1 {
+    margin-top: 24px;
+    color: #1565c0;
+}
+.controls {
+    margin: 18px 0;
+}
+button {
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    padding: 8px 18px;
+    margin: 0 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.2s;
+}
+button:hover {
+    background: #0d47a1;
+}
+#gameCanvas {
+    border: 2px solid #1976d2;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 14px #1976d2a0;
+    margin-bottom: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+footer {
+    color: #888;
+    margin: 20px 0 10px 0;
+    font-size: 0.95em;
+}
